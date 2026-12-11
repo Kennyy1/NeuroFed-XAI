@@ -1,0 +1,3 @@
+test_case,zip_created,zip_integrity_verified,image_hash_verified,decision_policy_preserved,passed
+accepted_pituitary,True,True,True,True,True
+deferred_prediction,True,True,True,True,True

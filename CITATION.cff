@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it."
+title: "NeuroFed-XAI: Explainable and Uncertainty-Aware Federated Learning for Brain Tumour MRI Classification"
+type: software
+version: "0.1.0"
+repository-code: "https://github.com/Kennyy1/NeuroFed-XAI"
+license: MIT
+authors:
+  - family-names: "Njoku"
+    given-names: "Camillus Ekene"
+keywords:
+  - federated learning
+  - brain tumour classification
+  - magnetic resonance imaging
+  - explainable artificial intelligence
+  - uncertainty estimation
+  - external validation
+  - MobileNetV3
+  - Grad-CAM

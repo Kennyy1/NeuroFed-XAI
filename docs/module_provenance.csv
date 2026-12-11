@@ -1,0 +1,18 @@
+file,source_cells,changes,syntax
+stages/internal_inference.py,"93,94,95",path parameterization; main guard; selected checkpoint initialization,PASS
+stages/internal_metrics.py,"96,97",path parameterization; main guard,PASS
+stages/calibration.py,"98,99",path parameterization; main guard,PASS
+stages/deferral.py,100,path parameterization; main guard,PASS
+stages/checkpoint_audit.py,101,path parameterization; main guard,PASS
+stages/gradcam_spatial.py,102,path parameterization; main guard,PASS
+stages/mobile_conversion.py,104,path parameterization; main guard,PASS
+stages/mobile_benchmark.py,105,path parameterization; main guard,PASS
+stages/centralized_training.py,121,path parameterization; main guard,PASS
+stages/nine_model_internal.py,122,path parameterization; main guard,PASS
+stages/bootstrap.py,123,path parameterization; main guard,PASS
+stages/gradcam_faithfulness.py,124,path parameterization; main guard,PASS
+stages/external_integrity.py,126,path parameterization; main guard,PASS
+stages/external_overlap.py,127,path parameterization; main guard,PASS
+stages/external_freeze.py,128,path parameterization; main guard,PASS
+stages/external_evaluation.py,129,path parameterization; main guard,PASS
+federated_core.py,"48,49,62",original functions; new configure wrapper,PASS

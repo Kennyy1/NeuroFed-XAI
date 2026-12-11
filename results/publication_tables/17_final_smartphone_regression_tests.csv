@@ -1,0 +1,9 @@
+test_id,test_case,application_version,smartphone,operating_system,browser,evaluation_date,passed,evidence_type
+R01,Pituitary classification displays 94.85% confidence,v2,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test
+R02,Grad-CAM heatmap and overlay work correctly,v2,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test
+R03,Accepted assessment ZIP downloads successfully,v2,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test
+R04,Extracted research_assessment.json opens correctly,v2,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test
+R05,Uploaded image SHA256 appears in the report,v2,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test
+R06,Uncertain prediction is correctly deferred,v2,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test
+R07,Deferred assessment ZIP downloads successfully,v2,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test
+R08,Deferred report does not disclose the candidate class,v2,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test

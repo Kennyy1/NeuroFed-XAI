@@ -1,0 +1,8 @@
+PIL
+keras
+matplotlib
+numpy
+pandas
+scipy
+sklearn
+tensorflow

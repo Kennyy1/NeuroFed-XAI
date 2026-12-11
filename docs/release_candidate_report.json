@@ -1,0 +1,11 @@
+{
+  "status": "PRIVATE_REVIEW_CANDIDATE",
+  "source_files": 17,
+  "publication_tables": 43,
+  "numerical_checks_passed": 36,
+  "private_prediction_files": 18,
+  "private_prediction_rows": 37431,
+  "screening_findings": [],
+  "public_release_approved": false,
+  "training_performed": false
+}

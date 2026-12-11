@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+*.keras
+*.tflite
+*.zip
+predictions/
+_private_review/

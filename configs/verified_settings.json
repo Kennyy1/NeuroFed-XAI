@@ -1,0 +1,32 @@
+{
+  "architecture": "MobileNetV3-Small",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "input_range": [
+    0,
+    255
+  ],
+  "classes": [
+    "glioma",
+    "meningioma",
+    "pituitary",
+    "notumor"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "clients": 5,
+  "temperature": 1.3641760447751972,
+  "confidence_threshold": 0.878,
+  "selected_model": "fedavg_seed123",
+  "external_thresholds": [
+    6,
+    8,
+    10
+  ]
+}

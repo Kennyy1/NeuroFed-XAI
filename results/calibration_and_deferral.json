@@ -1,0 +1,26 @@
+{
+  "internal": {
+    "raw_ece": 0.01659049936881257,
+    "calibrated_ece": 0.009351176212327448,
+    "raw_nll": 0.12423576156446627,
+    "calibrated_nll": 0.11222477294961941,
+    "accepted": 981,
+    "deferred": 99,
+    "coverage": 0.9083333333333333,
+    "selective_accuracy": 0.9887869520897044,
+    "accepted_errors": 11,
+    "error_capture": 0.7441860465116279
+  },
+  "external": {
+    "raw_ece": 0.17764356385918337,
+    "calibrated_ece": 0.14972485300296212,
+    "raw_nll": 1.1283329820512418,
+    "calibrated_nll": 0.8868463523478194,
+    "accepted": 2226,
+    "deferred": 853,
+    "coverage": 0.7229620006495615,
+    "selective_accuracy": 0.8468104222821204,
+    "accepted_errors": 341,
+    "error_capture": 0.5622593068035944
+  }
+}

@@ -1,0 +1,5 @@
+evaluation_stage,application_version,total_tests,passed,failed,pass_rate
+Original automated testing,v1,12,12,0,1.0
+Initial smartphone testing,v1,17,16,1,0.9411764705882353
+Automated correction testing,v2,2,2,0,1.0
+Final smartphone regression testing,v2,8,8,0,1.0

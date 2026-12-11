@@ -1,0 +1,13 @@
+test_case,prediction_match,decision_match,confidence_difference,explanation_available,processing_ms,passed
+accepted_class_0,True,True,0.0,True,765.3393060027156,True
+accepted_class_1,True,True,0.0,True,20.098418004636187,True
+accepted_class_2,True,True,0.0,True,18.993228004546836,True
+accepted_class_3,True,True,0.0,True,15.703829005360603,True
+deferred_case_1,True,True,0.0,True,17.453708001994528,True
+deferred_case_2,True,True,0.0,True,18.896448993473314,True
+accepted_incorrect_prediction,True,True,0.0,True,19.003547997272108,True
+missing_input,,,,,,True
+invalid_file,,,,,,True
+classification_without_explanation,,,,,,True
+deferred_interface_and_report,,,,,,True
+accepted_report_export,,,,,,True

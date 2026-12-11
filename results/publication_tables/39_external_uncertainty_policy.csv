@@ -1,0 +1,4 @@
+screening_threshold,samples,temperature,confidence_threshold,accepted_samples,deferred_samples,coverage,selective_accuracy,accepted_errors,deferred_errors,total_errors,error_capture_rate,accepted_tumour_as_notumor,coverage_target_met,selective_accuracy_target_met
+6,3079,1.3641760447751972,0.878,2226,853,0.7229620006495615,0.8468104222821204,341,438,779,0.5622593068035944,54,False,False
+8,2421,1.3641760447751972,0.878,1716,705,0.7087980173482032,0.8356643356643356,282,360,642,0.5607476635514018,45,False,False
+10,1422,1.3641760447751972,0.878,969,453,0.6814345991561181,0.8028895768833849,191,241,432,0.5578703703703703,39,False,False

@@ -1,0 +1,18 @@
+test_id,test_case,application_version,smartphone,operating_system,browser,evaluation_date,passed,evidence_type,observation
+M01,Application opens on smartphone,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M02,Login authentication works,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M03,Image upload works,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M04,Glioma classification matches,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M05,Meningioma classification matches,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M06,Pituitary classification matches,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M07,No-tumour classification matches,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M08,Classification probabilities displayed,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M09,Grad-CAM heatmap generated,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M10,Grad-CAM overlay displayed,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M11,Uncertain prediction deferred,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M12,Deferred candidate class withheld,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M13,High-confidence error reproduced,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M14,Assessment report downloads,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,False,User-reported manual test,JSON report opened in browser pretty-print mode
+M15,Clear/reset button works,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M16,Mobile interface is readable,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,
+M17,Research disclaimer is visible,v1,Redmi Note 13,Android 15,Google Chrome,2026-12-06,True,User-reported manual test,

@@ -1,0 +1,3 @@
+match_type,matched_pairs,matched_external_images,matched_original_images,conflicting_label_pairs
+byte_sha256,1810,1734,1810,0
+consistent_pixel_sha256,1870,1749,1870,0

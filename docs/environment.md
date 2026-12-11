@@ -1,0 +1,1 @@
+Original recorded training: TensorFlow 2.21.0, Keras 3.14.1. Original application: Gradio 6.32.0. Prior checkpoint verification: Python 3.13.18, TensorFlow 2.21.0, Keras 3.15.1. Metric requirements describe the verification environment, not a complete training lock.

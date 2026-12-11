@@ -1,0 +1,4 @@
+screening_threshold,original_external_images,excluded_images,retained_images,retention_rate,classes_retained,cohort_type
+6,5941,2862,3079,0.5182629187005554,4,primary
+8,5941,3520,2421,0.407507153677832,4,sensitivity
+10,5941,4519,1422,0.23935364416764854,4,sensitivity
