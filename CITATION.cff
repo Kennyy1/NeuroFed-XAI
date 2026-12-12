@@ -8,6 +8,9 @@ license: MIT
 authors:
   - family-names: "Njoku"
     given-names: "Camillus Ekene"
+    orcid: "https://orcid.org/0009-0005-7565-349X"
+  - family-names: "Ahiwe"
+    given-names: "Valentine Onyebuchi"
 keywords:
   - federated learning
   - brain tumour classification
